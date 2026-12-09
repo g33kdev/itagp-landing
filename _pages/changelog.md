@@ -6,6 +6,13 @@ include_in_header: true
 
 ## Changelog
 
+### **Version 1.9.3**
+
+What's New:
+
+- Fixed amounts below 1 (like 0.5 kg) being rejected when adding an entry
+- Stability and security improvements
+
 ### **Version 1.8.4**
 
 What's New:
