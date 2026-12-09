@@ -6,7 +6,7 @@ This file provides guidance to AI coding agents working with code in this reposi
 
 The landing page for **Is That a Good Price** (ITAGP), the offline iOS/Android price tracking app by g33kdev, served at itagp.g33kdev.com. It is a Jekyll static site built from Emil Baehr's "Automatic App Landing Page" GitHub Pages theme; `README.md` describes that template, not this site. GitHub Pages builds and deploys it from the `release` branch. There is no build script, test suite or linter.
 
-Changes go to `develop` first. Merging `develop` into `release` publishes them, then `release` is merged into `main`. `CNAME` is set on `release` and `main` but empty on `develop`, so don't carry it back to `develop`.
+There are two branches. Work goes into `main`, through a pull request from a feature branch. To publish, open a pull request that merges `main` into `release`. Never commit to `release` directly, so it stays a copy of a point in `main`'s history.
 
 ## Commands
 
