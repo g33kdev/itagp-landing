@@ -132,6 +132,7 @@ exclude:
   - LICENSE
   - README.md
   - CNAME
+  - AGENTS.md
 
 collections:
   pages:
